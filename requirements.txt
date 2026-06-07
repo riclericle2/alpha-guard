@@ -1,0 +1,4 @@
+# ast_obfuscator: Python 3.9+ standard library only (no third-party deps).
+# Later components (sgea conformal calibration, attacks) will add e.g.:
+#   numpy
+#   yfinance

@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+results_*.json
+*.pdf
+.DS_Store
